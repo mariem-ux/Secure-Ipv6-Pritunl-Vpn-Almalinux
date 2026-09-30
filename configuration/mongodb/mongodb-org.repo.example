@@ -1,0 +1,16 @@
+# ==============================================================================
+# What is this file & why do we configure it?
+# ------------------------------------------------------------------------------
+# This file (`mongodb-org.repo`) is a repository configuration file for AlmaLinux.
+# Think of a "package manager" (like `dnf` on AlmaLinux) as the official "App Store" 
+# for Linux. By default, AlmaLinux doesn't include MongoDB in its standard app store.
+# Therefore, we create this `.repo` file to give the system the exact web address 
+# and security keys needed to safely download and install official MongoDB packages.
+# ==============================================================================
+
+[mongodb-org-4.4]                                               # Unique repository identifier used by the package manager
+name=MongoDB Repository                                         # Human-readable descriptive name of the repository displayed during updates
+baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/4.4/x86_64/  # Official remote URL where AlmaLinux fetches the MongoDB packages ($releasever matches OS version)
+gpgcheck=1                                                      # Enables GPG signature verification to ensure packages are authentic and untampered
+enabled=1                                                       # Activates this repository so packages can be installed from it immediately
+gpgkey=https://www.mongodb.org/static/pgp/server-4.4.asc        # URL of MongoDB's public GPG signing key used to validate software integrity

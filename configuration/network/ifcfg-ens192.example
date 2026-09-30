@@ -1,0 +1,34 @@
+# ==============================================================================
+# What is this file & why do we configure it?
+# ------------------------------------------------------------------------------
+# This file (`ifcfg-ens192`) is the NetworkManager configuration profile for 
+# the primary network interface card (`ens192`) on AlmaLinux. 
+# We configure it manually to enforce fixed, static IPv4 and IPv6 addresses. 
+# In a server/VPN infrastructure environment, static addressing is mandatory 
+# so that clients, administrators, and the virtualization hypervisor can 
+# always reach the server reliably without IP changes caused by DHCP.
+# ==============================================================================
+
+TYPE=Ethernet             # Defines the network interface type as a standard Ethernet connection
+PROXY_METHOD=none         # Specifies that no automated proxy configuration method is used
+BROWSER_ONLY=no           # Ensures proxy settings (if any) apply system-wide, not just to browsers
+BOOTPROTO=none            # Disables DHCP (dynamic IP allocation); we use static IP addressing instead
+DEFROUTE=yes              # Marks this interface as the default route for outgoing network traffic
+IPV4_FAILURE_FATAL=no     # Prevents the interface from failing completely if IPv4 configuration encounters an error
+IPV6INIT=yes              # Enables IPv6 protocol support on this network interface
+IPV6_AUTOCONF=yes         # Allows automatic IPv6 stateless address autoconfiguration (SLAAC) if needed
+IPV6_DEFROUTE=yes         # Marks this interface as the default route for IPv6 traffic
+IPV6_FAILURE_FATAL=no     # Prevents the interface from failing if IPv6 configuration encounters an error
+NAME=ens192               # The internal descriptive name given to this NetworkManager connection profile
+DEVICE=ens192             # The physical/logical system name of the network interface card
+ONBOOT=yes                # Automatically brings up this network connection when the system boots up
+
+# --- IPv4 Static Configuration ---
+IPADDR=<SERVER_IPV4_ADDRESS>  # Static IPv4 address assigned to the server
+PREFIX=24                     # Subnet mask in CIDR notation (equivalent to 255.255.255.0)
+GATEWAY=<DEFAULT_GATEWAY>     # IPv4 address of the default gateway (router) for internet/local routing
+DNS1=<DNS_SERVER_IP>          # Primary DNS server used for name resolution
+
+# --- IPv6 Static Configuration (Dual-Stack) ---
+IPV6ADDR=<SERVER_IPV6_ADDRESS>/64   # Static IPv6 address assigned to the server with a /64 prefix
+IPV6_DEFAULTGW=<IPV6_GATEWAY>       # IPv6 address of the default gateway for routing IPv6 traffic
