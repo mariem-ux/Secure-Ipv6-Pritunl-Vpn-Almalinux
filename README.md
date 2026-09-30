@@ -65,7 +65,7 @@ The deployment ensures a secure bridge between remote client devices and interna
 Pritunl relies on MongoDB to store server states, user profiles, and organization data.
 * **Evidence**: Database service initialization and verification.
   
-  ![MongoDB Setup](screenshots/06-mongodb.png)
+  ![MongoDB Setup](screenshots/05-mongodb.png)
 
 ### 2. Pritunl Server Setup & Web Console
 After installing the Pritunl package and initializing the web console (`06-pritunl-installation.png`), the administrator defines the administrative credentials, public endpoints, and console ports.
