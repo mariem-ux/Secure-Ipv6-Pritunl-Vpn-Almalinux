@@ -4,7 +4,7 @@
 Install and configure the Pritunl VPN server (based on OpenVPN) on the AlmaLinux system to ensure centralized remote access management.
 
 ## Prerequisites
-- Operational AlmaLinux server with MongoDB installed as a backend[cite: 2].
+- Operational AlmaLinux server with MongoDB installed as a backend.
 - Root or sudo privileges.
 - Active internet connectivity to download official repository packages.
 
@@ -35,7 +35,7 @@ Install and configure the Pritunl VPN server (based on OpenVPN) on the AlmaLinux
 
 ## Result
 
-Pritunl is successfully installed and initialized on the AlmaLinux server, ready to be configured via its web administrative interface[cite: 2].
+Pritunl is successfully installed and initialized on the AlmaLinux server, ready to be configured via its web administrative interface.
 
 
 ## Evidence
