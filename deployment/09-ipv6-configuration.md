@@ -1,11 +1,11 @@
 # 09 - IPv6 Configuration & Dual-Stack Verification
 
 ## Objective
-Configure, test, and validate dual-stack IPv6 network connectivity and routing on the AlmaLinux server to ensure modern protocol compatibility[cite: 2].
+Configure, test, and validate dual-stack IPv6 network connectivity and routing on the AlmaLinux server to ensure modern protocol compatibility.
 
 ## Prerequisites
-- AlmaLinux server with dual-stack network interface (`ens192`) provisioned[cite: 2].
-- Valid IPv6 network parameters (IP address, prefix length, and IPv6 gateway) supplied by the network administrator[cite: 2].
+- AlmaLinux server with dual-stack network interface (`ens192`) provisioned.
+- Valid IPv6 network parameters (IP address, prefix length, and IPv6 gateway) supplied by the network administrator.
 
 ## Implementation Steps
 
