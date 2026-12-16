@@ -52,7 +52,12 @@ Here is the stack of tools and technologies leveraged throughout the deployment 
 
 The deployment ensures a secure bridge between remote client devices and internal private network infrastructure.
 
-[ Remote Users (IPv4 / IPv6) ] ---> ( Internet / Public Zone ) ---> [ Pritunl VPN Gateway (AlmaLinux) ] ---> [ Internal Private Network ]
+```mermaid
+flowchart LR
+    U["Remote Users<br/>(IPv4 / IPv6)"] --> I["Internet / Public Zone"]
+    I -->|"2222/tcp (Dual-Stack)"| G["Pritunl VPN Gateway<br/>(AlmaLinux)"]
+    G -->|"TUN (192.168.247.0/24)"| P["Internal Private Network"]
+```
 
 * **Public Interface**: Accepts incoming encrypted client connections on configurable ports (`2222/tcp` default or custom ports) with IPv4/IPv6 dual-stack enabled.
 * **TUN Interface**: Manages virtual network adapters (e.g., `192.168.247.0/24`) for connected clients.
