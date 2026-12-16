@@ -1,10 +1,10 @@
 # 02 - AlmaLinux 8.10 Installation
 
 ## Objective
-Install and configure the **AlmaLinux 8.10 (Minimal)** operating system inside the provisioned virtual machine on VMware ESXi[cite: 2].
+Install and configure the **AlmaLinux 8.10 (Minimal)** operating system inside the provisioned virtual machine on VMware ESXi.
 
 ## Prerequisites
-- The virtual machine created in ESXi with the AlmaLinux 8.10 ISO mounted[cite: 2].
+- The virtual machine created in ESXi with the AlmaLinux 8.10 ISO mounted.
 - Console access via the ESXi web client.
 
 ## Implementation Steps
