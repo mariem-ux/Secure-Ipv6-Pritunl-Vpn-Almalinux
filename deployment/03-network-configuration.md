@@ -4,7 +4,7 @@
 Configure persistent static IP addressing for both IPv4 and IPv6 protocols on the primary network interface (`ens192`) of the AlmaLinux server.
 
 ## Prerequisites
-- AlmaLinux 8.10 installed and running[cite: 2].
+- AlmaLinux 8.10 installed and running.
 - Assigned static IP parameters (IPv4/IPv6 addresses, subnet masks, gateways, and DNS servers) provided by the network administrator.
 
 ## Implementation Steps
@@ -14,12 +14,12 @@ Configure persistent static IP addressing for both IPv4 and IPv6 protocols on th
 ```bash
      nmcli device status
 ```
-   - Locate the target interface name (e.g., `ens192`)[cite: 2].
+   - Locate the target interface name (e.g., `ens192`).
 
 2. **Configure Static IPv4 and IPv6 Parameters:**
    - Edit or create the NetworkManager configuration file matching the sanitized template (`configuration/network/ifcfg-ens192.example`).
-   - Set parameters for static IPv4 addressing (IP address, netmask, gateway, DNS)[cite: 2].
-   - Configure dual-stack IPv6 parameters (static IPv6 address, prefix length, and IPv6 gateway)[cite: 2].
+   - Set parameters for static IPv4 addressing (IP address, netmask, gateway, DNS).
+   - Configure dual-stack IPv6 parameters (static IPv6 address, prefix length, and IPv6 gateway).
 
 3. **Apply Network Changes:**
    - Restart the NetworkManager service or reload the interface connection to apply the settings:
