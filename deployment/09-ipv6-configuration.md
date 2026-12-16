@@ -31,7 +31,7 @@ Configure, test, and validate dual-stack IPv6 network connectivity and routing o
 - Ensure that packet loss is 0% and response times are consistent over the IPv6 protocol layer.
 
 ## Result
-Dual-stack connectivity is fully operational, allowing the server to communicate seamlessly over both IPv4 and IPv6 networks[cite: 2].
+Dual-stack connectivity is fully operational, allowing the server to communicate seamlessly over both IPv4 and IPv6 networks.
 
 ## Evidence
 ![IPv6 Configuration](../screenshots/09-ipv6-configuration.png)
