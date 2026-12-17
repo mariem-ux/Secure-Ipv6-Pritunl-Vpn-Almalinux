@@ -1,11 +1,11 @@
 # 08 - QR Code Authentication (2FA)
 
 ## Objective
-Configure multi-factor authentication (MFA) using QR codes and authenticator apps (such as Google Authenticator) to secure VPN user connections[cite: 2].
+Configure multi-factor authentication (MFA) using QR codes and authenticator apps (such as Google Authenticator) to secure VPN user connections.
 
 ## Prerequisites
 - Pritunl VPN server running with configured organizations and users.
-- A mobile device with a TOTP authenticator app installed (e.g., Google Authenticator, Authy).
+- A mobile device with a TOTP authenticator app installed (Google Authenticator, Authy).
 
 ## Implementation Steps
 
@@ -24,7 +24,7 @@ Configure multi-factor authentication (MFA) using QR codes and authenticator app
 - Verify that the client prompts for the time-based one-time password (TOTP) authenticator code upon connection.
 
 ## Result
-Multi-factor authentication via QR code is successfully enforced, significantly strengthening security against unauthorized remote access[cite: 2].
+Multi-factor authentication via QR code is successfully enforced, significantly strengthening security against unauthorized remote access.
 
 ## Evidence
 ![QR Authentication](../screenshots/08-qr-authentication.png)
