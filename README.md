@@ -60,7 +60,7 @@ flowchart LR
 ```
 
 * **Public Interface**: Accepts incoming encrypted client connections on configurable ports (`2222/tcp` default or custom ports) with IPv4/IPv6 dual-stack enabled.
-* **TUN Interface**: Manages virtual network adapters (e.g., `192.168.247.0/24`) for connected clients.
+* **TUN Interface**: Manages virtual network adapters (example : `192.168.247.0/24`) for connected clients.
 
 ---
 
